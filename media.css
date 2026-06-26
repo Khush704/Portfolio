@@ -1,0 +1,12 @@
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .nav-menu { display: none; position: fixed; inset: 70px 0 0; background: var(--dark); flex-direction: column; align-items: center; justify-content: center; gap: 32px; z-index: 999; }
+    .nav-menu.active { display: flex; }
+    .hamburger { display: flex; }
+    .about-container, .featured-project { grid-template-columns: 1fr; gap: 32px; }
+    .hero-content-centered h1 { font-size: 2.2rem; }
+    .other-projects-grid { grid-template-columns: 1fr; }
+    .foot_main { flex-direction: column; text-align: center; }
+    .contact-title { font-size: 2rem; }
+    .skills-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+}
